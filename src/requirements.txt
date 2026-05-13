@@ -1,6 +1,6 @@
 appdirs==1.4.4
 attrs==22.1.0
-Authlib==0.15.6
+Authlib==1.6.12
 azure-common==1.1.28
 azure-core==1.26.1
 azure-servicebus==7.6.1
